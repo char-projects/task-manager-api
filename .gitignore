@@ -1,0 +1,12 @@
+.env
+
+# binaries
+task-manager-api
+*.exe
+*.out
+
+# vscode
+.vscode/
+
+# macOS
+.DS_Store
